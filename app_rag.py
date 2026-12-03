@@ -10,7 +10,7 @@ from langchain_core.prompts import PromptTemplate
 from langchain_core.runnables import RunnablePassthrough
 
 # --- SET YOUR API KEY HERE ---
-GROQ_API_KEY = "= GROQ_API_KEY"
+GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
 
 st.set_page_config(page_title="PDF RAG Chatbot", page_icon="📄")
 st.title("📄 Chat with your PDF")
